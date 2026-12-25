@@ -4,7 +4,13 @@ React + Vite + React Three Fiber + Framer Motion client, Express + MongoDB serve
 
 ## 👋 About Me
 
-Full-stack developer building responsive, performant web applications with a focus on modern interfaces and seamless user experiences.
+Full-stack developer building responsive, performant web applications. I design, build, and deploy modern web experiences with the MERN stack, React Three Fiber, and Framer Motion.
+
+Currently deploying projects at:
+- **The Gift Shelf**: thegiftshelf.in
+- **Alphabet Globe**: alphabet-globe.vercel.app
+- **Dermaclick**: dermaclick.co.in
+- **AstroPrianka**: astroprianka.in
 
 ## 🚀 Projects Overview
 
@@ -14,10 +20,10 @@ I've built the following projects showcasing a range of skills from MERN stack d
 
 | Project | Description | Tech Stack | Status |
 |---------|-------------|------------|--------|
-| **The Gift Shelf** | Full e-commerce platform with customer storefront, admin back office, payments and accounting | React, Vite, Node.js, Express, MongoDB Atlas, Cloudinary, Razorpay, JWT | Live 🌎 |
-| **Alphabet Globe** | Interactive 3D alphabet globe controllable via webcam hand gestures | React, Three.js, React Three Fiber, MediaPipe Hands, Express | Demoed to 300+ students |
+| **The Gift Shelf** | Full e-commerce platform with customer storefront, admin back office, payments and accounting | React, Vite, Node.js, Express, MongoDB Atlas, Cloudinary, Razorpay, JWT | [Live](https://thegiftshelf.in) 🌎 |
+| **Alphabet Globe** | Interactive 3D alphabet globe controllable via webcam hand gestures | React, Three.js, React Three Fiber, MediaPipe Hands, Express | [Demo](https://alphabet-globe.vercel.app) · Shown to 300+ students |
 | **ScoutPro AI** | AI-powered sports talent scouting - analyze player videos and generate scouting reports | React, Recharts, Node.js, MongoDB, Gemini API | Prototype in progress |
-| **DHR Companion** | Offline-first guide for Darjeeling Himalayan Railway tourists | React, Vite, PWA, Geolocation API, Chrome on-device AI | Working prototype |
+| **DHR Companion** | Offline-first guide for Darjeeling Himalayan Railway tourists | React, Vite, PWA, Geolocation API, Chrome on-device AI | Working prototype (local) |
 
 ### 📦 All Projects
 
