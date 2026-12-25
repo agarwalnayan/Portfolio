@@ -1,0 +1,328 @@
+[
+ {
+  "id": "the-gift-shelf",
+  "name": "The Gift Shelf",
+  "badge": "Live · taking orders",
+  "live": "https://thegiftshelf.in",
+  "gh": "https://github.com/agarwalnayan/The-Gift-Shelf",
+  "short": "The full e-commerce platform behind my personalised gifting brand: customer storefront, admin back office, payments and accounting.",
+  "stack": [
+   "React",
+   "Vite",
+   "Node.js",
+   "Express",
+   "MongoDB Atlas",
+   "Cloudinary",
+   "Razorpay",
+   "JWT"
+  ],
+  "problem": "My gifting brand needed its own store, plus a back office to run orders, products and promotions without a developer in the loop. I built both.",
+  "role": "Solo developer. I design, build and maintain the backend API, the customer storefront and the admin panel, and I run the business it supports.",
+  "status": "In production at thegiftshelf.in and receiving real orders.",
+  "arch": "customer/ (React + Vite)  ──┐\nadmin/    (React + Vite)  ──┼── REST /api/v1 ── backend/ (Express)\n                            │        │ routes → controllers → services\n                 JWT + roles │        ├─ MongoDB Atlas (Mongoose models)\n                            │        ├─ Cloudinary (images)\n                            │        └─ Razorpay (payments)",
+  "feats": [
+   "Storefront: product pages, cart, checkout and product customisation.",
+   "Admin panel: orders, products, categories, catalogue masters, customers, users, vendors.",
+   "Manual and social-media order entry, so orders from chats and calls land in the same system.",
+   "Promotions, coupons, festivals, badges, banners, homepage and CMS management.",
+   "Accounting models: accounts, journal entries and reconciliation.",
+   "Admin and superadmin roles; admin accounts can’t self-register through the API.",
+   "Sitemap route and SEO settings for the store."
+  ],
+  "chal": [
+   "Keeping three apps consistent on one API and one database.",
+   "Modelling orders, payments, promotions and vendors so the business can be run from the admin screen."
+  ],
+  "dec": [
+   "Split customer and admin into separate Vite apps sharing one backend, so storefront changes can’t break staff tools.",
+   "Layered the backend as routes, controllers and services so payment and order logic stays out of request handlers."
+  ],
+  "order": 0,
+  "photos": []
+ },
+ {
+  "id": "alphabet-globe",
+  "name": "Alphabet Globe",
+  "badge": "Personal · demoed to 300+ students",
+  "live": "https://alphabet-globe.vercel.app",
+  "gh": "https://github.com/agarwalnayan/alphabet-globe",
+  "short": "A 3D alphabet globe you steer with your hand through a webcam.",
+  "stack": [
+   "React",
+   "Three.js",
+   "React Three Fiber",
+   "MediaPipe Hands",
+   "Express"
+  ],
+  "problem": "I wanted an interactive 3D alphabet a whole room could watch and control without a keyboard.",
+  "role": "Solo: front end, gesture hook and upload backend.",
+  "status": "Working and deployed. Shown live to 300+ students in a college bridge course.",
+  "arch": "React app\n ├─ GlobeView: Three.js scene, GLB letters on a Fibonacci sphere\n ├─ useHandGestures: MediaPipe Hands from webcam\n └─ AdminPanel: upload / delete models\n        │ REST\nExpress + multer → /models",
+  "feats": [
+   "Letters are GLB models spread around a sphere with a Fibonacci layout.",
+   "Open palm pauses rotation, a fist starts it, left and right hand movement turns the globe.",
+   "Password-protected admin panel to upload, manage and delete models.",
+   "Unit tests for the layout maths."
+  ],
+  "chal": [
+   "Turning noisy hand landmarks into stable gestures by averaging palm points."
+  ],
+  "dec": [
+   "Model uploads live on a small Express server, so letters can change without a redeploy."
+  ],
+  "order": 1,
+  "photos": [
+   {
+    "src": "/img/ag_ui.jpg",
+    "cap": "Alphabet Globe on the classroom display: hand detected, gesture guide on screen"
+   },
+   {
+    "src": "/img/ag_class.jpg",
+    "cap": "The class watching the demo on the display"
+   },
+   {
+    "src": "/img/ag_d1.jpg",
+    "cap": "Demo setup: a webcam on a tripod reading hand gestures"
+   },
+   {
+    "src": "/img/ag_d2.jpg",
+    "cap": "Explaining the gesture controls to the class"
+   },
+   {
+    "src": "/img/br2.jpg",
+    "cap": "Alphabet Globe demo during Bridge Course 2026"
+   }
+  ]
+ },
+ {
+  "id": "scoutpro-ai",
+  "name": "ScoutPro AI",
+  "badge": "Personal · prototype in progress",
+  "gh": "https://github.com/agarwalnayan/scoutpro-ai",
+  "short": "Upload a performance video and get a structured player report from AI.",
+  "stack": [
+   "React",
+   "Recharts",
+   "Node.js",
+   "MongoDB",
+   "Gemini API"
+  ],
+  "problem": "Scouts review hours of video by hand. I wanted to see how far AI could turn footage into a comparable report.",
+  "role": "Solo. Started at GDG Siliguri’s Build with AI event and still developing it.",
+  "status": "Working prototype, not production. AI analysis depends on API quota, so treat results as experimental.",
+  "arch": "React (Dashboard · Players · Analysis · Reports)\n  │ REST\nExpress + upload → frames → Gemini 2.0 Flash\n  │                      └ fallback when quota is hit\nMongoDB (Player, Report)",
+  "feats": [
+   "Video upload with drag and drop.",
+   "Technical, physical, tactical and mental scores per analysis.",
+   "Player pages, report views and charts."
+  ],
+  "chal": [
+   "Getting consistent structured output from an image-analysing model."
+  ],
+  "dec": [
+   "Kept players and reports as separate records so one player can have many analyses."
+  ],
+  "order": 2,
+  "photos": [
+   {
+    "src": "/img/sp_ui.jpg",
+    "cap": "ScoutPro AI: Player Analysis screen in live Gemini mode"
+   },
+   {
+    "src": "/img/hack2.jpg",
+    "cap": "At the GDG Siliguri hackathon where ScoutPro AI started"
+   },
+   {
+    "src": "/img/hack1.jpg",
+    "cap": "Working on ScoutPro AI at a GDG Siliguri event"
+   },
+   {
+    "src": "/img/sp_b.jpg",
+    "cap": "Coding ScoutPro AI at the hackathon"
+   }
+  ]
+ },
+ {
+  "id": "dhr-companion",
+  "name": "DHR Companion",
+  "badge": "Personal · hackathon project",
+  "gh": "https://github.com/agarwalnayan/dhr-companion",
+  "short": "An offline-first guide for tourists riding the Darjeeling Himalayan Railway. It loads once, then works with no signal.",
+  "stack": [
+   "React",
+   "Vite",
+   "PWA",
+   "Geolocation API",
+   "Chrome on-device AI"
+  ],
+  "problem": "Mobile signal drops on the hill route, which is exactly where riders have questions about the railway. The app has to keep working with no connection.",
+  "role": "I built the app: the pages, the offline retrieval layer, the location logic and the PWA setup.",
+  "status": "Working prototype running locally. I haven’t confirmed a public deployment. The on-device AI path depends on browser support and falls back to local retrieval.",
+  "arch": "React + Vite PWA (service worker, auto-update)\n Pages: Home · Journey · Ask DHR\n Ask DHR: question → tokenise → score against local knowledge base\n            (ranked by rider location) → grounded answer\n            └ if Chrome’s on-device model exists, it rephrases from the same context\n Geolocation + haversine distance for nearby context",
+  "feats": [
+   "Installable PWA that works offline after the first load.",
+   "Ask DHR answers questions fully client-side from a local knowledge base, with location-aware ranking.",
+   "Uses Chrome’s on-device Prompt API when available, and the UI says which mode produced each answer.",
+   "Journey page, demo journey panel, online and offline indicator, and a language switcher (English and Hindi, at least)."
+  ],
+  "chal": [
+   "Keeping answers trustworthy offline: the model is told to answer only from retrieved context and never invent facts.",
+   "Ranking answers by where the rider is, using a haversine distance check."
+  ],
+  "dec": [
+   "Built retrieval first and made on-device AI an optional layer behind one function, so the app works in any browser.",
+   "Showed the answer mode in the UI instead of implying AI is always on."
+  ],
+  "order": 3,
+  "photos": [
+   {
+    "src": "/img/dhr.jpg",
+    "cap": "DHR Companion running locally"
+   }
+  ]
+ },
+ {
+  "id": "team-task-tracker",
+  "name": "Team Task Tracker",
+  "badge": "Personal",
+  "gh": "https://github.com/agarwalnayan/team-task-tracker",
+  "short": "A MERN team task manager with roles, comments and live notifications.",
+  "stack": [
+   "MongoDB",
+   "Express",
+   "React",
+   "Tailwind",
+   "Socket.IO"
+  ],
+  "problem": "Small teams need one place to assign work and see its status.",
+  "role": "Solo, full stack.",
+  "status": "Working MERN app. Its AI helpers and real-time features exist in the code; I haven’t verified how finished each is.",
+  "arch": "React + Tailwind → REST → Express\n  middleware: auth, validation, rate limit, helmet\n  Socket.IO live updates · winston logs\n  MongoDB (tasks, teams, comments, notifications)",
+  "feats": [
+   "JWT login with user and admin roles.",
+   "Teams you join by code; task assignment, status and priority.",
+   "Comments and notifications."
+  ],
+  "chal": [
+   "Keeping permissions clear across users, teams and admins."
+  ],
+  "dec": [
+   "Validation and error handling live in middleware to keep controllers small."
+  ],
+  "order": 4,
+  "photos": []
+ },
+ {
+  "id": "bug-hunter-arena",
+  "name": "Bug Hunter Arena",
+  "badge": "Personal · built for a college event",
+  "gh": "https://github.com/agarwalnayan/bughunter-arena",
+  "short": "A timed debugging and reverse-engineering platform for a live team event.",
+  "stack": [
+   "PHP",
+   "MySQL",
+   "JavaScript"
+  ],
+  "problem": "A college tech event needed a fair, timed three-hour debugging contest with a live scoreboard.",
+  "role": "Solo: platform, challenges and admin tools.",
+  "status": "Built for the event. Architecture is documented in the repository.",
+  "arch": "Team browser → index / arena / challenge pages\n   │ sessions + access checks\n challenges/type_*.php (inspect, decode, logic, bypass, obfuscated, final)\n   │ validate_*.php → MySQL\n admin/: start, stop, reset, leaderboard\n event_control table = single source of truth for timing",
+  "feats": [
+   "Team login with hashed passwords and sessions.",
+   "Six challenge types, with clues hidden in browser dev tools.",
+   "Server-side answer checks, hints and a live leaderboard.",
+   "Admin start, stop, timer reset and registration toggle."
+  ],
+  "chal": [
+   "Keeping every team’s timer consistent."
+  ],
+  "dec": [
+   "Moved event state from config files into one database table so admins can change it live."
+  ],
+  "order": 5,
+  "photos": [
+   {
+    "src": "/img/bh_arena.jpg",
+    "cap": "Teams working through challenges in the lab, with the live leaderboard on the projector"
+   },
+   {
+    "src": "/img/bh_lb.jpg",
+    "cap": "Live leaderboard projected during the event"
+   },
+   {
+    "src": "/img/bh_part.jpg",
+    "cap": "Participants inside the challenge console"
+   },
+   {
+    "src": "/img/bh_login.jpg",
+    "cap": "Team login screens across the lab"
+   },
+   {
+    "src": "/img/bh_code.jpg",
+    "cap": "Challenge validation code: prepared statements and a database-driven event timer"
+   }
+  ]
+ },
+ {
+  "id": "dermaclick",
+  "name": "Dermaclick",
+  "badge": "Client project · live",
+  "live": "https://www.dermaclick.co.in",
+  "gh": "https://github.com/agarwalnayan/Dermaclick-cosmetic-website",
+  "short": "A fast product-showcase site for a cosmetics brand, with a safe workflow for updating the catalogue.",
+  "stack": [
+   "React",
+   "Vite",
+   "Cloudflare Pages"
+  ],
+  "problem": "A cosmetics client needed a quick, searchable showcase of face-care and hair-care products that they could keep up to date.",
+  "role": "Freelance. I designed and built the site, its SEO setup and the catalogue tooling.",
+  "status": "Live at dermaclick.co.in.",
+  "arch": "products.json + public/products/*.jpg\n      │ build (Vite)\n React pages: Home · Category · Product detail\n      │\n Cloudflare Pages (dist/)\n\n dev-only /local-admin ─ export ─ catalogue:promote script ─ products.json",
+  "feats": [
+   "Category and product-detail pages driven by one JSON catalogue.",
+   "Dev-only local admin to edit products, export, then promote changes with a script.",
+   "Catalogue audit script and tests to catch bad data before it ships.",
+   "Sitemap, robots and per-category URLs for search; WhatsApp enquiry buttons."
+  ],
+  "chal": [
+   "Letting a non-developer update products without a database or risking a broken live site."
+  ],
+  "dec": [
+   "Chose a static JSON catalogue with promote and audit scripts: cheaper, faster and easier to recover than a backend."
+  ],
+  "order": 6,
+  "photos": []
+ },
+ {
+  "id": "astroprianka",
+  "name": "AstroPrianka",
+  "badge": "Client project · live",
+  "live": "https://astroprianka.in",
+  "gh": "https://github.com/agarwalnayan/AstroPrianka-Freelance",
+  "short": "A calm, mobile-friendly website for an astrologer, where enquiries go straight to WhatsApp.",
+  "stack": [
+   "React",
+   "Vite",
+   "Tailwind CSS",
+   "Vercel"
+  ],
+  "problem": "A consultant needed a professional web presence without the cost or complexity of a booking system.",
+  "role": "Freelance. I built the front end: pages, layout, SEO helpers and deployment setup.",
+  "status": "Live at astroprianka.in. A frontend-only site where enquiries go straight to WhatsApp.",
+  "arch": "React + Vite SPA (Tailwind)\n Pages: Home · About · Services · Contact · Privacy\n Enquiries → WhatsApp / phone (no backend by design)\n Vercel rewrites for direct deep links",
+  "feats": [
+   "Five pages with shared layout and per-page SEO metadata.",
+   "WhatsApp call-to-actions instead of forms, matching how the owner already works.",
+   "Placeholders for the owner’s approved images and bio, so no unverified claims ship."
+  ],
+  "chal": [
+   "Making deep links such as /services work on a single-page app host."
+  ],
+  "dec": [
+   "Kept it frontend-only: no data to store, nothing to breach, nothing to maintain."
+  ],
+  "order": 7,
+  "photos": []
+ }
+]

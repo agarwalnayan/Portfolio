@@ -1,0 +1,175 @@
+{
+ "about": [
+  "I’m a BCA student at Inspiria Knowledge Campus who learns by building and shipping. I’ve worked across the stack, from React interfaces to REST APIs, database design, authentication and payments.",
+  "One of my projects runs in production with real users, which taught me to care about validation, access control and what happens when things fail. I also experiment, like a globe you steer with your hand.",
+  "Data structures and system design are what I’m working on next, and I want a team where I can learn from stronger engineers while shipping real work."
+ ],
+ "skills": [
+  {
+   "h": "Frontend",
+   "items": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Vite",
+    "Tailwind CSS"
+   ]
+  },
+  {
+   "h": "Backend",
+   "items": [
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "PHP",
+    "JWT auth",
+    "Role-based access"
+   ]
+  },
+  {
+   "h": "Data and services",
+   "items": [
+    "MongoDB",
+    "MySQL",
+    "MongoDB Atlas",
+    "Cloudinary",
+    "Razorpay"
+   ]
+  },
+  {
+   "h": "CS fundamentals",
+   "items": [
+    "Java",
+    "C",
+    "Python",
+    "DSA in Java",
+    "OOP",
+    "Recursion",
+    "Binary trees",
+    "Queues"
+   ]
+  },
+  {
+   "h": "Tools",
+   "items": [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman"
+   ]
+  }
+ ],
+ "beyond": [
+  {
+   "t": "Ground Zero North Bengal Hackathon",
+   "d": "5th place in the Ethical Hacking competition on 9 November 2024, organised by ISOEH Siliguri and hosted by Cyraksha Siliguri. Team: Midnight Coders."
+  },
+  {
+   "t": "Aignite 2025",
+   "d": "24+ hour AI hackathon with 130+ teams. My team built EduAid, an AI-powered personalised learning platform."
+  },
+  {
+   "t": "GDG Siliguri",
+   "d": "Build with AI / Agentic Premier League, where ScoutPro AI began."
+  },
+  {
+   "t": "Tech Head, Computing Club",
+   "d": "Led technical initiatives and workshops at Inspiria Knowledge Campus, after serving as an executive member who helped organise hackathons and coding events. Bug Hunter Arena was built for one of these events."
+  },
+  {
+   "t": "Smart India Hackathon 2024",
+   "d": "Team lead: ideation, solution design and development."
+  },
+  {
+   "t": "Code for Communities: Toy Train Edition",
+   "d": "GDG Siliguri hackathon built around the Darjeeling Himalayan Railway. DHR Companion came out of it."
+  },
+  {
+   "t": "GDG DevFest Siliguri 2026",
+   "d": "Attended the regional developer conference."
+  },
+  {
+   "t": "Bridge course demo",
+   "d": "Showed Alphabet Globe live to 300+ students."
+  }
+ ],
+ "engineering": [
+  {
+   "t": "Layered backends",
+   "d": "Routes, controllers and services kept separate, with validation and error-handling middleware (The Gift Shelf, Team Task Tracker)."
+  },
+  {
+   "t": "Security basics",
+   "d": "JWT auth, role-based access, hashed passwords, request validation, rate limiting and helmet across my backends."
+  },
+  {
+   "t": "Tests and tooling",
+   "d": "Unit tests for the globe layout maths, and audit and test scripts guarding the Dermaclick catalogue."
+  },
+  {
+   "t": "Hard technical problems",
+   "d": "Real-time updates with Socket.IO, webcam hand tracking with MediaPipe, 3D rendering with Three.js, and LLM image analysis with Gemini."
+  },
+  {
+   "t": "Documentation",
+   "d": "READMEs, setup steps and an architecture write-up for Bug Hunter Arena."
+  }
+ ],
+ "gallery": [
+  {
+   "k": "toytrain",
+   "alt": "Event banner for Google Developer Groups Siliguri Code for Communities, Toy Train Edition",
+   "cap": "Code for Communities: Toy Train Edition, GDG Siliguri",
+   "wide": false
+  },
+  {
+   "k": "hack2",
+   "alt": "Two participants working on laptops at a hackathon table",
+   "cap": "At a GDG Siliguri hackathon",
+   "wide": true
+  },
+  {
+   "k": "hack1",
+   "alt": "Laptop showing the ScoutPro AI project in VS Code under purple event lighting",
+   "cap": "Working on ScoutPro AI at a GDG Siliguri event",
+   "wide": false
+  },
+  {
+   "k": "dhr",
+   "alt": "DHR Companion app open on a laptop screen",
+   "cap": "DHR Companion running locally",
+   "wide": false
+  },
+  {
+   "k": "devfest",
+   "alt": "Nayan Agarwal standing beside the DevFest Siliguri 2026 banner",
+   "cap": "GDG DevFest Siliguri 2026",
+   "wide": false
+  },
+  {
+   "k": "comp",
+   "alt": "Nayan seated at a laptop among other participants at the Ground Zero hackathon",
+   "cap": "Ground Zero North Bengal Hackathon, 9 Nov 2024",
+   "wide": false
+  },
+  {
+   "k": "cert",
+   "alt": "Certificate of Achievement for 5th place in the Ethical Hacking competition at Ground Zero North Bengal Hackathon",
+   "cap": "5th place, Ethical Hacking competition",
+   "wide": true
+  },
+  {
+   "k": "br2",
+   "alt": "Students and faculty smiling and giving thumbs up in a classroom during the bridge course",
+   "cap": "Bridge Course 2026: Alphabet Globe demo",
+   "wide": true
+  },
+  {
+   "k": "br1",
+   "alt": "Group photo in the classroom during the bridge course",
+   "cap": "Bridge Course 2026",
+   "wide": false
+  }
+ ]
+}
